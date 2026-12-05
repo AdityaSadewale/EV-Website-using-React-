@@ -29,9 +29,6 @@ A modern **Single Page EV (Electric Vehicle) Website** built using **React.js** 
 
 
 
-
-
-
 ---
 
 ## ⚙️ Installation & Setup
