@@ -25,10 +25,6 @@ A modern **Single Page EV (Electric Vehicle) Website** built using **React.js** 
 - Vite / Create React App (Based on your setup)
 
 ---
-
-
-
-
 ---
 
 ## ⚙️ Installation & Setup
